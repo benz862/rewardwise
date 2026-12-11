@@ -20,7 +20,7 @@ body{
 }
 .wrap{max-width:680px;margin:0 auto;padding:0 1rem}
 .site-header{background:var(--dark);color:var(--cream);padding:1.4rem 0 1.2rem}
-.brand-row{display:flex;align-items:center;gap:.9rem}
+.brand-row{display:flex;align-items:center;justify-content:center;text-align:center;gap:.9rem}
 .brand-logo{width:72px;height:72px;flex:none}
 .rw-brand{text-align:center;margin:1.4rem 0 .2rem}
 .rw-logo{max-width:420px;width:100%;height:auto}
@@ -78,7 +78,7 @@ input[aria-invalid="true"]{border-color:var(--error)}
 .signup input{border-color:var(--gold)}
 #signup-btn{background:var(--gold);border:2px solid var(--gold);color:var(--dark);font-weight:bold;width:100%}
 .signup-status{margin:.7rem 0 0;min-height:1.4em}
-.site-footer{background:var(--dark);color:var(--cream);padding:1.1rem 0 1.4rem;font-size:.92rem}
+.site-footer{background:var(--dark);color:var(--cream);padding:1.1rem 0 1.4rem;font-size:.92rem;text-align:center}
 .footer-brand{color:var(--gold)}
 :focus{outline:none}
 :focus-visible{outline:3px solid var(--focus);outline-offset:2px}
