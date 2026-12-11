@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RewardWise Wallet Audit Kit — Is Your Credit Card Paying You? | RewardWise by SkillBinderTools</title>
+<meta name="description" content="RewardWise audits the credit cards already in your wallet: every annual fee, every credit, every point — and a clear verdict per card. Free 1% Leak Calculator and free 1-Page Annual Fee Audit. Kit $49.95 on Etsy.">
+<meta name="theme-color" content="#102C29">
+<link rel="canonical" href="https://rewardwise.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RewardWise by SkillBinderTools">
+<meta property="og:title" content="RewardWise — Is your credit card paying you, or are you paying it?">
+<meta property="og:description" content="A wallet audit kit for couples and households 55+. Every annual fee checked, every card given a verdict: keep, barely pays, downgrade, or cancel candidate. Free calculator inside.">
+<meta property="og:url" content="https://rewardwise.app/">
+<meta property="og:image" content="https://rewardwise.app/img/hero.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="RewardWise — Is your credit card paying you, or are you paying it?">
+<meta name="twitter:description" content="Audit the cards you already own. Free 1% Leak Calculator + free 1-Page Annual Fee Audit. Kit $49.95.">
+<meta name="twitter:image" content="https://rewardwise.app/img/hero.png">
+<link rel="icon" type="image/png" href="rewardwise-icon.png">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Product","name":"RewardWise Wallet Audit Kit","description":"A credit card annual fee audit kit for US couples and households: an 8-tab workbook, a 40-page cash-back-first playbook, a self-audit template pack and the 1% Leak Calculator. Audits the cards you already own; recommends no new cards.","brand":{"@type":"Brand","name":"RewardWise by SkillBinderTools"},"offers":{"@type":"Offer","url":"https://www.etsy.com/listing/4637874137/rewardwise-wallet-audit-kit-credit-card","priceCurrency":"USD","price":"49.95","availability":"https://schema.org/InStock"}}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap brand-row">
+    <img class="brand-logo" src="skillbinder-logo.png" alt="SkillBinder logo" width="72" height="72">
+    <div>
+      <p class="brand">RewardWise <span class="brand-by">by SkillBinderTools</span></p>
+      <p class="tagline">Earn smarter. Redeem better. Keep more.</p>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap wide">
+      <img class="hero-logo" src="img/rewardwise-reversed.png" alt="RewardWise — Credit Card Rewards Strategy" width="900" height="300">
+      <h1 class="hero-h">Is your credit card paying you — or are you paying it?</h1>
+      <p class="hero-sub">RewardWise audits the cards already in your wallet — every annual fee,
+      every credit you actually used, every point balance — and gives each card a plain verdict:
+      <strong>keep, barely pays, downgrade, or cancel candidate.</strong> No new cards pushed. Just the maths.</p>
+      <p class="hero-cta">
+        <a class="btn btn-gold" href="https://www.etsy.com/listing/4637874137/rewardwise-wallet-audit-kit-credit-card">Get the Wallet Audit Kit — $49.95 on Etsy</a>
+        <a class="btn btn-ghost" href="#audit">Try the free calculator first</a>
+      </p>
+      <img class="hero-img" src="img/hero.png" alt="The RewardWise Wallet Audit Kit: workbook, playbook and templates" width="1200" height="1200">
+    </div>
+  </section>
+
+  <!-- CALCULATOR + FREE AUDIT -->
+  <div class="wrap" id="audit">
+    <div class="rw-brand">
+      <img class="rw-logo" src="rewardwise-logo.png" alt="RewardWise — Credit Card Rewards Strategy, by SkillBinderTools" width="900" height="300">
+    </div>
+    <h1>The 1% Leak Calculator</h1>
+    <p class="intro">A card that pays 1% when your spending could earn 2% is not a small
+    difference — it is a leak. Type in what you already spend and see what the leak
+    costs you every year. No new spending. No new card pushed. Just the maths.</p>
+
+    <div class="mode-toggle" role="group" aria-label="Calculator mode">
+      <button type="button" id="mode-business" class="mode-btn" aria-pressed="true">Business</button>
+      <button type="button" id="mode-household" class="mode-btn" aria-pressed="false">Household</button>
+    </div>
+    <p class="mode-note" id="mode-note">Business mode: for owners putting serious spend on one card.</p>
+
+    <form id="calc-form" novalidate>
+      <div class="field">
+        <label for="spend">Monthly card spend ($)</label>
+        <input id="spend" name="spend" type="number" inputmode="decimal" min="0" step="any" value="20000" required>
+      </div>
+      <div class="field">
+        <label for="current-rate">Current reward rate (%)</label>
+        <input id="current-rate" name="current-rate" type="number" inputmode="decimal" min="0" max="10" step="any" value="1" required>
+      </div>
+      <div class="field">
+        <label for="target-rate">Target reward rate (%)</label>
+        <input id="target-rate" name="target-rate" type="number" inputmode="decimal" min="0" max="10" step="any" value="2" required>
+      </div>
+      <div class="field">
+        <label for="fee">Annual fee of the better card ($)</label>
+        <input id="fee" name="fee" type="number" inputmode="decimal" min="0" step="any" value="95" required>
+      </div>
+      <p class="error" id="form-error" role="alert" hidden></p>
+      <div class="actions">
+        <button type="button" id="reset-btn">Reset</button>
+        <button type="button" id="print-btn">Print or save as PDF</button>
+      </div>
+    </form>
+
+    <section class="results" aria-labelledby="result-headline">
+      <h2 class="headline" id="result-headline" aria-live="polite">You are leaving $4,705 a year on the table</h2>
+      <table class="results-table">
+        <tbody>
+          <tr><th scope="row">Current annual rewards</th><td id="out-current">$4,800</td></tr>
+          <tr><th scope="row">Target annual rewards</th><td id="out-target">$9,600</td></tr>
+          <tr><th scope="row">Annual gain, net of the fee</th><td id="out-gain">$4,705</td></tr>
+          <tr><th scope="row">Five-year gain</th><td id="out-five">$23,525</td></tr>
+        </tbody>
+      </table>
+      <div class="bars" aria-hidden="true">
+        <div class="bar-row">
+          <span class="bar-label">Now</span>
+          <div class="bar-track"><div class="bar bar-current" id="bar-current" style="width:50%"></div></div>
+        </div>
+        <div class="bar-row">
+          <span class="bar-label">Target</span>
+          <div class="bar-track"><div class="bar bar-target" id="bar-target" style="width:100%"></div></div>
+        </div>
+      </div>
+      <p class="assumptions">Assumes the same spending, no interest, no caps, and every
+      purchase eligible at the stated rates. If you carry a balance, interest wipes out
+      rewards fast — pay in full first. The $4,705 headline is the calculator's worked
+      example at $40,000 a month — an example, not a promise. Your numbers will differ.</p>
+    </section>
+
+    <section class="signup" aria-labelledby="signup-heading">
+      <h2 id="signup-heading">Get the free 1-Page Annual Fee Audit</h2>
+      <p>The calculator shows the leak. The free 1-Page Annual Fee Audit shows whether
+      the cards already in your wallet are paying you — or you are paying them.
+      One page, fillable, with a worked example. Enter your email and the audit is
+      yours on the next screen — we will also email you a copy for your records.</p>
+      <form id="signup-form" novalidate>
+        <div class="field">
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <button type="submit" id="signup-btn">Send me the free audit</button>
+        <p class="signup-status" id="signup-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </div>
+
+  <!-- WHAT'S INSIDE -->
+  <section class="section">
+    <div class="wrap wide">
+      <h2 class="section-h">What the kit is</h2>
+      <p class="section-sub">A wallet audit kit for US couples and households — especially 55+,
+      snowbirds and two-home households — who already hold rewards cards and want the maths,
+      not the hype. Four files, instant download on Etsy.</p>
+      <img class="wide-img" src="img/whats-inside.png" alt="What is inside the RewardWise Wallet Audit Kit" width="1200" height="1200">
+      <div class="cards">
+        <article class="card">
+          <img src="img/fee-audit.png" alt="The Fee Audit tab of the Annual Fee Audit Workbook" width="1200" height="1200">
+          <h3>1. The Annual Fee Audit Workbook</h3>
+          <p>An 8-tab spreadsheet: Start Here, Fee Audit, Points Inventory, Bonus Tracker,
+          5/24 Tracker, Points vs Cash, Dashboard and Leak Calculator. One row per card,
+          per person — the verdicts calculate themselves.</p>
+        </article>
+        <article class="card">
+          <img src="img/playbook.png" alt="A page from the Cash-Back-First Playbook" width="1200" height="1200">
+          <h3>2. The Cash-Back-First Playbook</h3>
+          <p>40 pages, 179 fillable fields, 2027 Edition. Every chapter maps to a workbook
+          tab, so the paper and the spreadsheet always agree. Fill it on screen or print it.</p>
+        </article>
+        <article class="card">
+          <img src="img/templates.png" alt="The Wallet Intake Sheet from the Self-Audit Template Pack" width="1200" height="1200">
+          <h3>3. The Self-Audit Template Pack</h3>
+          <p>4 pages, 171 fillable fields: Wallet Intake Sheet, My Written Card Strategy,
+          Quarterly Review Checklist and the Annual Fee Anniversary Calendar — so a fee
+          never renews unnoticed again.</p>
+        </article>
+        <article class="card">
+          <img src="img/leak-calculator.png" alt="The 1% Leak Calculator tab in the workbook" width="1200" height="1200">
+          <h3>4. The 1% Leak Calculator</h3>
+          <p>The same calculator you used above, as a workbook tab and a web page.
+          Run it whenever a card, a fee or your spending changes.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS / VERDICTS -->
+  <section class="section alt">
+    <div class="wrap wide">
+      <h2 class="section-h">Fifteen minutes, once a quarter</h2>
+      <div class="steps">
+        <div class="step"><p class="step-n">1</p><p><strong>List every card</strong> on the Fee Audit tab — fee, credits you actually used, value you actually got — and let it print the verdict.</p></div>
+        <div class="step"><p class="step-n">2</p><p><strong>Check points vs cash</strong> before any redemption. Below 1 cent per point, cash usually wins.</p></div>
+        <div class="step"><p class="step-n">3</p><p><strong>Read the Dashboard</strong> — your household totals, fees, value and net — then run the whole audit again next quarter.</p></div>
+      </div>
+      <p class="verdicts"><span class="v v-keep">KEEP</span> <span class="v v-barely">BARELY PAYS</span> <span class="v v-down">DOWNGRADE</span> <span class="v v-cancel">CANCEL CANDIDATE</span></p>
+      <p class="section-sub">Every card gets one of four verdicts, from its own numbers — not from anyone's opinion, and never because a bank is paying a commission. RewardWise earns nothing if you apply for, keep, downgrade or cancel any card.</p>
+      <img class="wide-img" src="img/dashboard.png" alt="The workbook Dashboard with household totals and verdicts" width="1200" height="1200">
+    </div>
+  </section>
+
+  <!-- PRICES -->
+  <section class="section">
+    <div class="wrap wide">
+      <h2 class="section-h">Two ways in</h2>
+      <div class="prices">
+        <article class="price price-main">
+          <h3>The Complete Kit</h3>
+          <p class="amount">$49.95</p>
+          <p>All four files: workbook, playbook, template pack and calculator. The full audit, done properly, every quarter.</p>
+          <p><a class="btn btn-teal" href="https://www.etsy.com/listing/4637874137/rewardwise-wallet-audit-kit-credit-card">Get the kit on Etsy</a></p>
+        </article>
+        <article class="price">
+          <h3>Start with the Workbook</h3>
+          <p class="amount">$19.95</p>
+          <p>The Annual Fee Audit Workbook on its own — the same 8 tabs and the same verdicts, without the playbook and templates.</p>
+          <p><a class="btn btn-teal" href="https://www.etsy.com/listing/4637859713/annual-fee-audit-workbook-credit-card">Get the workbook on Etsy</a></p>
+        </article>
+      </div>
+      <p class="section-sub">Not sure yet? <a href="#audit">Run the free calculator</a> and take the free 1-Page Annual Fee Audit first. That is what they are for.</p>
+    </div>
+  </section>
+
+  <!-- TRUST -->
+  <section class="section alt">
+    <div class="wrap wide">
+      <h2 class="section-h">The rules we sell by</h2>
+      <ul class="rules">
+        <li><strong>Pay in full, first.</strong> Only charge what you can pay in full, every month. If you are carrying revolving credit card debt, pay the debt down first — no bonus, perk or "free trip" is worth the interest.</li>
+        <li><strong>Education only.</strong> RewardWise is a digital educational product. It is not financial, tax or legal advice, and SkillBinderTools is not a financial advisor.</li>
+        <li><strong>No new cards recommended.</strong> The kit audits the cards you already own. It contains no application links and recommends no specific card.</li>
+        <li><strong>Examples are examples.</strong> The $4,705 figure is the worked example printed in the workbook — not a result promised to you. Card fees, credits and offers change; confirm current terms with the card issuer.</li>
+        <li><strong>How this was made.</strong> RewardWise was designed and directed by SkillBinderTools and produced with AI assistance: AI tools helped draft and build the workbook, playbook, templates and this site under our direction, and every formula and verdict in the shipped files was checked against our written specification before release. It is not handmade, and no part of it is presented as such.</li>
+        <li><strong>Not affiliated.</strong> SkillBinderTools and RewardWise are not affiliated with, sponsored by, or endorsed by any bank, card issuer, airline, hotel company or loyalty program.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap wide">
+    <p>For education only. This is not financial advice. Reward rates and annual fees vary by card and change often. Confirm current terms with the card issuer.</p>
+    <p class="footer-brand"><img class="footer-logo" src="skillbinder-logo.png" alt="" width="36" height="36"> RewardWise by SkillBinderTools · Earn smarter. Redeem better. Keep more.</p>
+    <p><a href="https://rewardwise.app">rewardwise.app</a> · <a href="mailto:info@skillbinder.com">info@skillbinder.com</a> · <a href="https://www.etsy.com/shop/SkillBinderTools">SkillBinderTools on Etsy</a></p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
