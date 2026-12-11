@@ -114,7 +114,9 @@ input[aria-invalid="true"]{border-color:var(--error)}
 .section.alt{background:#fff}
 .section-h{color:var(--dark);font-size:2rem;line-height:1.2;margin:.2rem 0 .6rem}
 .section-sub{max-width:68ch}
-.wide-img{max-width:760px;width:100%;height:auto;border-radius:12px;margin:1rem 0}
+.wide-img{max-width:760px;width:100%;height:auto;border-radius:12px;display:block;margin:1rem auto}
+.section.centered{text-align:center}
+.section.centered .section-sub{margin-left:auto;margin-right:auto}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem;margin-top:1.2rem}
 .card{background:#fff;border:2px solid var(--gold);border-radius:12px;padding:1rem}
 .section.alt .card{background:var(--cream)}
